@@ -1,0 +1,77 @@
+{
+  "books": [
+    {
+      "title": "The Midfield Notebook",
+      "subtitle": "Reading the Game from the Centre of the Pitch",
+      "category": "Sports & Football",
+      "cover": "",
+      "color": "#1F2A24",
+      "short": "A thinking player's guide to positioning, passing and awareness.",
+      "description": ["Sample description. Replace this with the real description of your book.", "Add as many paragraphs as you need, one per line in this list."],
+      "learn": ["How to scan the pitch before receiving the ball", "Positioning basics for midfielders", "Simple habits that improve decision-making"],
+      "audience": ["Players and coaches", "Football fans who want to understand the game"],
+      "details": { "Format": "Paperback and Kindle", "Pages": "120", "Language": "English", "Publisher": "MAIIO DIGITAL" },
+      "amazonUrl": "https://www.amazon.com/",
+      "featured": true,
+      "sample": true
+    },
+    {
+      "title": "Training Sessions for Youth Football Coaches",
+      "subtitle": "Plans You Can Run This Week",
+      "category": "Sports & Football",
+      "cover": "",
+      "color": "#E7DFCD",
+      "short": "Ready-to-use session plans for coaches working with young players.",
+      "description": ["Sample description. Replace with your own text."],
+      "learn": ["How to structure a 60-minute session", "Simple drills that need little equipment"],
+      "audience": ["Volunteer and school coaches"],
+      "details": { "Format": "Paperback and Kindle", "Pages": "150", "Language": "English", "Publisher": "MAIIO DIGITAL" },
+      "amazonUrl": "https://www.amazon.com/",
+      "sample": true
+    },
+    {
+      "title": "Study Smarter",
+      "subtitle": "A Practical Guide to Learning Anything",
+      "category": "Education & Learning",
+      "cover": "",
+      "color": "#2B2B2D",
+      "short": "Simple, tested study methods for students at any level.",
+      "description": ["Sample description. Replace with your own text."],
+      "learn": ["How to plan study time", "How to remember more with less repetition"],
+      "audience": ["Students", "Self-learners"],
+      "details": { "Format": "Paperback and Kindle", "Pages": "140", "Language": "English", "Publisher": "MAIIO DIGITAL" },
+      "amazonUrl": "https://www.amazon.com/",
+      "featured": true,
+      "sample": true
+    },
+    {
+      "title": "Milo and the Midnight Goal",
+      "subtitle": "A Picture Story",
+      "category": "Children's Books",
+      "cover": "",
+      "color": "#1E2D4A",
+      "short": "A bedtime story about a boy, a football and a very quiet night.",
+      "description": ["Sample description. Replace with your own text."],
+      "learn": ["Gentle lessons about patience and practice"],
+      "audience": ["Children aged 4 to 8", "Parents reading at bedtime"],
+      "details": { "Format": "Paperback", "Pages": "32", "Language": "English", "Publisher": "MAIIO DIGITAL" },
+      "amazonUrl": "https://www.amazon.com/",
+      "featured": true,
+      "sample": true
+    },
+    {
+      "title": "The Quiet Sketchbook",
+      "subtitle": "A Journal for Slow Ideas",
+      "category": "Other Publications",
+      "cover": "",
+      "color": "#D8D3C7",
+      "short": "A blank-page journal with prompts for sketching and thinking.",
+      "description": ["Sample description. Replace with your own text."],
+      "learn": [],
+      "audience": ["Anyone who likes to draw, plan or reflect"],
+      "details": { "Format": "Paperback", "Pages": "110", "Language": "English", "Publisher": "MAIIO DIGITAL" },
+      "amazonUrl": "https://www.amazon.com/",
+      "sample": true
+    }
+  ]
+}
