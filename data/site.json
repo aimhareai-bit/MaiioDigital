@@ -1,0 +1,24 @@
+{
+  "name": "MAIIO DIGITAL",
+  "tagline": "Independent publishing across sports, education, creativity, and beyond.",
+  "email": "maiiosc.digital@gmail.com",
+  "formEndpoint": "",
+  "counter": { "enabled": true, "namespace": "maiiodigital-site", "key": "visits" },
+  "intro": [
+    "We are a small, independent creative group with a simple ambition: to create, publish, and share useful ideas with the world.",
+    "Our work focuses on books, educational resources, sports, creativity, and digital publishing.",
+    "We believe good ideas do not need to come from big publishing houses. They can begin with a small team, a simple concept, and the willingness to create something meaningful.",
+    "Every publication is an opportunity to learn, explore, and share knowledge."
+  ],
+  "about": [
+    { "heading": "How we publish", "text": ["We publish independently. Each book starts as a simple idea, is written and refined by our small team, and is then released through Amazon so readers can find it easily."] },
+    { "heading": "What we care about", "text": ["Clear writing, useful content and honest presentation. We would rather publish a few books we are proud of than many we are not."] },
+    { "heading": "Where we are going", "text": ["We plan to keep growing our catalogue across sports, education, children's books and other creative projects, one publication at a time."] }
+  ],
+  "categories": [
+    { "name": "Sports & Football", "blurb": "Books on football, training and the thinking behind the game." },
+    { "name": "Education & Learning", "blurb": "Practical guides for students, teachers and curious minds." },
+    { "name": "Children's Books", "blurb": "Stories and activity books for young readers." },
+    { "name": "Other Publications", "blurb": "Journals, creative projects and everything in between." }
+  ]
+}
