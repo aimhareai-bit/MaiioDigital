@@ -4,7 +4,7 @@ const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const slug = s => String(s).toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
 const page = document.body.dataset.page;
-const PAL = ['#1F2A24','#E7DFCD','#2B2B2D','#C9CFC4','#1E2D4A','#D9A441','#D8D3C7'];
+const PAL = ['#6E2A2A','#1F3B3A','#B5651D','#2F4B3A','#1E2D4A','#7A6A4F','#3A3A3C','#8C3B2E','#4A5D6E','#A38B5E'];
 const isDark = h => { const n = parseInt(h.slice(1), 16); return (0.299*(n>>16) + 0.587*(n>>8&255) + 0.114*(n&255)) < 140; };
 const get = p => fetch(p, {cache:'no-cache'}).then(r => { if (!r.ok) throw new Error(p); return r.json(); });
 const link = b => 'book.html?b=' + encodeURIComponent(b.slug);
@@ -46,8 +46,14 @@ async function counter(site) {
 }
 
 function home(site, books) {
-  const W = [46,58,40,64,50,44,56], H = [300,340,270,330,290,320,280];
-  $('#shelf').innerHTML = books.map((b, i) => `<a class="spine" href="${link(b)}" aria-label="${esc(b.title)}" style="width:${W[i%7]}px;height:${H[i%7]}px;background:${b._c};color:${isDark(b._c)?'#F6F3EC':'#161616'};--d:${i*70}ms"><span>${esc(b.title)}</span></a>`).join('');
+ const shown = books.slice(0, 48), per = 12;
+  const rows = Math.max(3, Math.ceil(shown.length / per));
+  let html = '';
+  for (let r = 0; r < rows; r++) {
+    html += '<div class="case-row">' + shown.slice(r*per, (r+1)*per).map((b, k) => { const i = r*per + k; return `<a class="book-spine" href="${link(b)}" title="${esc(b.title)}" aria-label="${esc(b.title)}" style="--w:${22 + (i*13%5)*3}px;--h:${130 + (i*37%5)*10}px;background-color:${b._c};color:${isDark(b._c)?'#F6F3EC':'#161616'};--d:${i*40}ms"><span>${esc(b.title)}</span></a>`; }).join('') + '</div><div class="case-board"></div>';
+  }
+  $('#shelf').innerHTML = html;
+
   const f = books.filter(b => b.featured);
   $('#featured-list').innerHTML = (f.length ? f : books).slice(0, 3).map(item).join('');
   $('#intro-text').innerHTML = (site.intro || []).map(p => `<p>${esc(p)}</p>`).join('');
