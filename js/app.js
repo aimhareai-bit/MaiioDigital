@@ -46,13 +46,7 @@ async function counter(site) {
 }
 
 function home(site, books) {
- const shown = books.slice(0, 48), per = 12;
-  const rows = Math.max(3, Math.ceil(shown.length / per));
-  let html = '';
-  for (let r = 0; r < rows; r++) {
-    html += '<div class="case-row">' + shown.slice(r*per, (r+1)*per).map((b, k) => { const i = r*per + k; return `<a class="book-spine" href="${link(b)}" title="${esc(b.title)}" aria-label="${esc(b.title)}" style="--w:${22 + (i*13%5)*3}px;--h:${130 + (i*37%5)*10}px;background-color:${b._c};color:${isDark(b._c)?'#F6F3EC':'#161616'};--d:${i*40}ms"><span>${esc(b.title)}</span></a>`; }).join('') + '</div><div class="case-board"></div>';
-  }
-  $('#shelf').innerHTML = html;
+$('#shelf').innerHTML = books.slice(0, 12).map(b => `<a class="wall-item" href="${link(b)}" aria-label="${esc(b.title)}"><span class="cvr">${cover(b)}</span><span class="t">${esc(b.title)}</span></a>`).join(''); 
 
   const f = books.filter(b => b.featured);
   $('#featured-list').innerHTML = (f.length ? f : books).slice(0, 3).map(item).join('');
