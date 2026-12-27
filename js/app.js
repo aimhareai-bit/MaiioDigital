@@ -46,7 +46,8 @@ async function counter(site) {
 }
 
 function home(site, books) {
-$('#shelf').innerHTML = books.slice(0, 12).map(b => `<a class="wall-item" href="${link(b)}" aria-label="${esc(b.title)}"><span class="cvr">${cover(b)}</span><span class="t">${esc(b.title)}</span></a>`).join(''); 
+$('#shelf').innerHTML = categories(site, books).map(c => `<section class="wall-cat"><h3><a href="books.html#${c.slug}">${esc(c.name)}</a></h3><div class="wall">${c.books.map(b => `<a class="wall-item" href="${link(b)}" aria-label="${esc(b.title)}"><span class="cvr">${cover(b)}</span><span class="t">${esc(b.title)}</span></a>`).join('')}</div></section>`).join('');
+
 
   const f = books.filter(b => b.featured);
   $('#featured-list').innerHTML = (f.length ? f : books).slice(0, 3).map(item).join('');
