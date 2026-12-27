@@ -145,6 +145,13 @@ form button{margin-top:1.6rem}
 .wall .ph-m{display:none}
 @media(max-width:900px){.wall{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:560px){.wall{grid-template-columns:repeat(3,1fr);gap:1.6rem 1rem}}
+/* covers grouped by category */
+.walls{margin-top:3.5rem}
+.walls .wall{margin-top:0}
+.wall-cat{margin-bottom:4rem}
+.wall-cat h3{font-size:1.7rem;margin-bottom:1.6rem;padding-bottom:.8rem;border-bottom:1px solid var(--rule)}
+.wall-cat h3 a{text-decoration:none}
+.wall-cat h3 a:hover{text-decoration:underline}
 
 
 
