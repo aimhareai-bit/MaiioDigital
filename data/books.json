@@ -1,77 +1,743 @@
 {
   "books": [
     {
-      "title": "The Midfield Notebook",
-      "subtitle": "Reading the Game from the Centre of the Pitch",
-      "category": "Sports & Football",
-      "cover": "",
-      "color": "#1F2A24",
-      "short": "A thinking player's guide to positioning, passing and awareness.",
-      "description": ["Sample description. Replace this with the real description of your book.", "Add as many paragraphs as you need, one per line in this list."],
-      "learn": ["How to scan the pitch before receiving the ball", "Positioning basics for midfielders", "Simple habits that improve decision-making"],
-      "audience": ["Players and coaches", "Football fans who want to understand the game"],
-      "details": { "Format": "Paperback and Kindle", "Pages": "120", "Language": "English", "Publisher": "MAIIO DIGITAL" },
-      "amazonUrl": "https://www.amazon.com/",
-      "featured": true,
-      "sample": true
-    },
-    {
-      "title": "Training Sessions for Youth Football Coaches",
-      "subtitle": "Plans You Can Run This Week",
-      "category": "Sports & Football",
-      "cover": "",
-      "color": "#E7DFCD",
-      "short": "Ready-to-use session plans for coaches working with young players.",
-      "description": ["Sample description. Replace with your own text."],
-      "learn": ["How to structure a 60-minute session", "Simple drills that need little equipment"],
-      "audience": ["Volunteer and school coaches"],
-      "details": { "Format": "Paperback and Kindle", "Pages": "150", "Language": "English", "Publisher": "MAIIO DIGITAL" },
-      "amazonUrl": "https://www.amazon.com/",
-      "sample": true
-    },
-    {
-      "title": "Study Smarter",
-      "subtitle": "A Practical Guide to Learning Anything",
-      "category": "Education & Learning",
-      "cover": "",
-      "color": "#2B2B2D",
-      "short": "Simple, tested study methods for students at any level.",
-      "description": ["Sample description. Replace with your own text."],
-      "learn": ["How to plan study time", "How to remember more with less repetition"],
-      "audience": ["Students", "Self-learners"],
-      "details": { "Format": "Paperback and Kindle", "Pages": "140", "Language": "English", "Publisher": "MAIIO DIGITAL" },
-      "amazonUrl": "https://www.amazon.com/",
-      "featured": true,
-      "sample": true
-    },
-    {
-      "title": "Milo and the Midnight Goal",
-      "subtitle": "A Picture Story",
+      "title": "Kind Kids Say Please",
+      "subtitle": "25 Illustrated Stories About Everyday Manners",
       "category": "Children's Books",
-      "cover": "",
-      "color": "#1E2D4A",
-      "short": "A bedtime story about a boy, a football and a very quiet night.",
-      "description": ["Sample description. Replace with your own text."],
-      "learn": ["Gentle lessons about patience and practice"],
-      "audience": ["Children aged 4 to 8", "Parents reading at bedtime"],
-      "details": { "Format": "Paperback", "Pages": "32", "Language": "English", "Publisher": "MAIIO DIGITAL" },
-      "amazonUrl": "https://www.amazon.com/",
-      "featured": true,
-      "sample": true
+      "cover": "https://m.media-amazon.com/images/I/61maQR+WRcL._SL1430_.jpg",
+      "color": "#183830",
+      "short": "A collection of 25 short illustrated stories for reading aloud, about the everyday manners children meet at home, at the table, in the park and at a friend's house.",
+      "description": [
+        "Mia wants a cookie, but when Grandpa asks for the little word she forgot, she guesses \"Banana?\" Leo runs off with his new red kite before he remembers to thank Aunt Jo. Zoe spins straight into Ben's tower of blocks.",
+        "Kind Kids Say Please is a collection of 25 short stories for reading aloud, about the everyday manners children meet at home, at the table, in the park and at a friend's house. The children of one friendly neighborhood, with Grandpa, Grandma, Aunt Jo and Biscuit the dog, get things a little wrong, and then find a kinder way.",
+        "The stories cover saying please, thank you, sorry, excuse me and \"you're welcome,\" greeting people, sharing, taking turns, listening, table manners, covering coughs and sneezes, knocking before entering, asking before borrowing, tidying up, using an inside voice, including someone left out, holding the door, winning and losing gracefully, respecting grandparents, being gentle with pets, keeping hands to yourself, looking at people when they talk, being a polite guest, asking before touching what isn't yours, and telling the truth.",
+        "Each story has its own pen-and-ink illustration, in the style of a classic storybook.",
+        "• 25 stories, one for each manner",
+        "• 25 black-and-white pen-and-ink illustrations",
+        "• Large, clear type for reading aloud",
+        "• 108 pages, 7 x 10 inches",
+        "• For ages 3 to 7",
+        "A book for bedtime, story time, or any quiet moment together."
+      ],
+      "learn": [
+        "Saying please, thank you, sorry, excuse me and \"you're welcome\"",
+        "Greeting people, sharing, taking turns and listening",
+        "Table manners, tidying up and using an inside voice",
+        "Including someone left out, being a polite guest and telling the truth"
+      ],
+      "audience": [
+        "Children aged 3 to 7",
+        "Parents reading at bedtime or story time"
+      ],
+      "details": {
+        "Format": "Paperback",
+        "Pages": "108",
+        "Language": "English",
+        "Publisher": "MAIIO SPORTING CO"
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0HXYQKXWG"
     },
     {
-      "title": "The Quiet Sketchbook",
-      "subtitle": "A Journal for Slow Ideas",
+      "title": "The Parts of You I Never Knew: Dad",
+      "subtitle": "A keepsake journal of your life, your dreams, and your wishes for us",
+      "category": "Other Publications",
+      "cover": "https://m.media-amazon.com/images/I/617QX-co0JL._SL1422_.jpg",
+      "color": "#103020",
+      "short": "A keepsake journal that asks your dad about the life he had before you arrived, to be filled in at his own pace and kept in his own handwriting.",
+      "description": [
+        "You know the father he is to you. You know his chair, his jokes, the way he says your name. But he had a whole life before you arrived, and most of us never get around to asking about it.",
+        "This journal does the asking. Give it to your dad, let him fill it in at his own pace, and get it back as a book in his own handwriting.",
+        "Inside are 168 questions in 12 chapters, from his childhood and first job to the day he became a father, the hard years, the dreams he set aside, and what he hopes for you.",
+        "A few of the questions:",
+        "\"What games did you play until it got dark?\"",
+        "\"What sacrifice did you make that we may not know about?\"",
+        "\"Which dream did you set aside, and why?\"",
+        "\"What question did you hope we would ask?\"",
+        "What you'll find inside:",
+        "• 168 questions, each with at least nine lines to write on",
+        "• A photograph page and a page for extra stories in every chapter",
+        "• A page at the front for you to write why you gave him this book",
+        "• Space for his letter to his children, and for your letter back",
+        "• A page for the recipe, the saying, and the secret he wants kept",
+        "• 132 pages at 7 x 10 inches, with plenty of room for big handwriting",
+        "There is no right way to fill it in. Short answers count, and he can skip any question or chapter that doesn't fit his life.",
+        "A gift for Father's Day, his birthday, Christmas, or retirement, or for an ordinary day when you finally want to know."
+      ],
+      "learn": [
+        "168 questions in 12 chapters, from his childhood and first job to the day he became a father",
+        "A photograph page and a page for extra stories in every chapter",
+        "Space for his letter to his children, and for your letter back",
+        "A page for the recipe, the saying, and the secret he wants kept"
+      ],
+      "audience": [
+        "Adult children looking for a gift for their dad",
+        "Fathers who want to leave their story for their children"
+      ],
+      "details": {
+        "Format": "Hardcover",
+        "Pages": "132",
+        "Language": "English",
+        "Publisher": "MAIIO SPORTING CO"
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0HXTV1Z57"
+    },
+    {
+      "title": "The Parts of You I Never Knew: Mom",
+      "subtitle": "A keepsake journal of your life, your dreams, and your wishes for us",
       "category": "Other Publications",
       "cover": "",
-      "color": "#D8D3C7",
-      "short": "A blank-page journal with prompts for sketching and thinking.",
-      "description": ["Sample description. Replace with your own text."],
-      "learn": [],
-      "audience": ["Anyone who likes to draw, plan or reflect"],
-      "details": { "Format": "Paperback", "Pages": "110", "Language": "English", "Publisher": "MAIIO DIGITAL" },
-      "amazonUrl": "https://www.amazon.com/",
-      "sample": true
+      "color": "#381838",
+      "short": "A keepsake journal that asks your mom about the life she had before anyone called her Mom, to be answered in her own time and kept in her own handwriting.",
+      "description": [
+        "You know the mother she is to you. You know her voice on the phone, the look she gives you, the way she laughs. But before anyone called her Mom, she was a girl with friends, plans, and secrets of her own, and most of us never think to ask about that part of her life.",
+        "This journal asks for you. Give it to your mom, let her answer in her own time, and one day you will have her story in her own handwriting.",
+        "Inside are 168 questions in 12 chapters. They go back to her girlhood and school days, her work and money, friendship and love, and how she became a mother. They also ask about the woman behind the word Mom, the hard years, her body and growing older, what she believes, her own mother and grandmothers, the dreams she set aside, and what she wishes for you.",
+        "A few of the questions:",
+        "\"Who were you before anyone called you Mom?\"",
+        "\"How did you come to be our mother?\"",
+        "\"Which dream did you set aside, and why?\"",
+        "\"What would you like us to ask you more often?\"",
+        "What you'll find inside:",
+        "• 168 questions, each with at least nine lines to write on",
+        "• A photograph page and a page for extra stories in every chapter",
+        "• A page at the front for you to write why you gave her this book",
+        "• Space for her letter to her children, and for your letter back",
+        "• A page for the recipe, the saying, and the secret she wants kept",
+        "• 132 pages at 7 x 10 inches, with plenty of room for big handwriting",
+        "There is no right way to fill it in. Short answers count, and she can skip any question or chapter that doesn't fit her life.",
+        "A gift for Mother's Day, her birthday, Christmas, or retirement, or for an ordinary afternoon when you finally want to ask."
+      ],
+      "learn": [
+        "168 questions in 12 chapters, from her girlhood and school days to how she became a mother",
+        "A photograph page and a page for extra stories in every chapter",
+        "Space for her letter to her children, and for your letter back",
+        "A page for the recipe, the saying, and the secret she wants kept"
+      ],
+      "audience": [
+        "Adult children looking for a gift for their mom",
+        "Mothers who want to leave their story for their children"
+      ],
+      "details": {
+        "Format": "Paperback",
+        "Pages": "132",
+        "Language": "English",
+        "Publisher": "MAIIO SPORTING CO"
+      },
+      "amazonUrl": ""
+    },
+    {
+      "title": "Top Flight: Season by Season",
+      "subtitle": "An Unofficial History of the Premier League Era, 1992–2026",
+      "category": "Sports & Football",
+      "cover": "images/covers/31064.jpg",
+      "color": "#080808",
+      "short": "An unofficial history of English football's top division from the breakaway summer of 1992 to Arsenal's title in 2026, season by season.",
+      "description": [
+        "Thirty-four seasons. Every title race, every great escape.",
+        "Top Flight: Season by Season is an unofficial history of English football's top division from the breakaway summer of 1992 to Arsenal's title in 2026. It goes through every season of the Premier League era in order: who won and how, who went down, the matches people still talk about, and the numbers behind each campaign.",
+        "Every season gets its own eight-page chapter:",
+        "- the final league table, with every club's full record",
+        "- the story of the title race and the fight against relegation",
+        "- memorable matches and key facts",
+        "- top scorers, award winners and the PFA Team of the Year",
+        "- season records, attendances and a directory of every club with its manager and ground",
+        "It's designed for browsing and checked against published results. It works as a reference to keep on the shelf, settles arguments, and makes a good gift for the fan who remembers it all.",
+        "This is an unofficial, independent publication. It is not affiliated with, authorised or endorsed by the Premier League, The Football Association or any club. Club and competition names are trademarks of their owners and are used for identification only."
+      ],
+      "learn": [
+        "The final league table for every season, with every club's full record",
+        "The story of each title race and the fight against relegation",
+        "Memorable matches and key facts",
+        "Top scorers, award winners and the PFA Team of the Year",
+        "Season records, attendances and a directory of every club with its manager and ground"
+      ],
+      "audience": [
+        "Football fans who remember the Premier League era",
+        "Anyone looking for a reference to keep on the shelf or a gift for a fan"
+      ],
+      "details": {
+        "Format": "Hardcover",
+        "Pages": "276",
+        "Language": "English",
+        "Publisher": "MAIIO SPORTING CO"
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0HXDC7QY8"
+    },
+    {
+      "title": "Dogesh Ji: The Most Overlooked Breed",
+      "subtitle": "An Illustrated Guide to India's Native Dog: Origins, Anatomy, Behaviour, Regional Breeds, and Care",
+      "category": "Other Publications",
+      "cover": "images/covers/31070.jpg",
+      "color": "#101008",
+      "short": "An honest, illustrated guide to India's native dog, the Indian Pariah Dog or Indie, covering its origins, anatomy, behaviour, regional breeds and care.",
+      "description": [
+        "A dog without a pedigree is not a dog without a history.",
+        "Across the villages, towns, and coastlines of India lives one of the oldest and most capable free-breeding dog populations on Earth. Known by many names—Indian Pariah Dog, Indian Native Dog, INDog, or simply Indie—this remarkable landrace was shaped not by show-ring fashions, but by thousands of years of climate, landscape, and everyday life alongside people.",
+        "Dogesh Ji: The Most Overlooked Breed leaves behind both old stigma and internet mythology to give curious readers, adopters, and dog lovers an honest, illustrated guide to India's native dog. Grounded in South Asian archaeology, peer-reviewed population genetics, veterinary guidelines, and sixteen real documentary photographs, this reference book covers everything you need to understand and care for an Indian native dog.",
+        "Inside this illustrated guide:",
+        "- Origins & Terminology: What separates a landrace from a kennel-club breed, why \"street dog\" is a living situation rather than DNA, and what archaeology and genetics actually prove.",
+        "- Anatomy & Visual Guides: Bespoke conformation and measurement diagrams, a visual 1–9 Body Condition Score guide, and why lean native dogs are often misread as underweight.",
+        "- Mind, Senses & Everyday Care: Reward-based training for independent thinkers, reading subtle canine body language, sensory differences, balanced nutrition, toxic foods to avoid, and preventive healthcare.",
+        "- Street Life & International Adoption: How humane Catch-Neuter-Vaccinate-Return (CNVR) works, apartment living, and a practical import-planning guide for the US, UK, Canada, and Australia.",
+        "- Regional Native Dogs of India: Profiles and photographs celebrating India's wider canine heritage—including the Rajapalayam, Chippiparai, Kombai, Mudhol (Pashmi) Hound, Rampur Greyhound, Himalayan Sheepdog, and Manipur's newly documented Haofa (Tangkhul Hui) dog.",
+        "- Reference Sections: A glossary of canine and natural-history terms, curated further reading with source notes, and full photograph credits.",
+        "Whether you are adopting an Indie, researching South Asian natural history, or simply looking closer at the alert, self-possessed dogs sharing India's streets, this book offers a clear, practical, and deeply respectful guide."
+      ],
+      "learn": [
+        "Origins and terminology: what separates a landrace from a kennel-club breed",
+        "Anatomy and visual guides, including a 1-9 Body Condition Score guide",
+        "Reward-based training, body language, nutrition and preventive healthcare",
+        "Street life, humane CNVR and international adoption",
+        "Regional native dogs of India, from the Rajapalayam to the Haofa"
+      ],
+      "audience": [
+        "People adopting an Indie",
+        "Readers researching South Asian natural history",
+        "Dog lovers"
+      ],
+      "details": {
+        "Format": "Paperback",
+        "Pages": "83",
+        "Language": "English",
+        "Publisher": "MAIIO SPORTING CO"
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0HWZSM1KJ"
+    },
+    {
+      "title": "100 NBA Legends",
+      "subtitle": "The Greatest Basketball Players of all time: Career Stats, Honours and stories, updated for 2026",
+      "category": "Sports",
+      "cover": "images/covers/31063.jpg",
+      "color": "#000000",
+      "short": "The story of professional basketball through 100 of its greatest players, one page each, in A-to-Z order by surname.",
+      "description": [
+        "One hundred points in a night. Eleven championship rings. A 7 ft 6 in centre from Shanghai. A high school sophomore left off the varsity who became Michael Jordan.",
+        "100 NBA Legends tells the story of professional basketball through 100 of its greatest players, from George Mikan's Minneapolis Lakers to Shai Gilgeous-Alexander's Oklahoma City Thunder. Each player gets one page, set in A-to-Z order by surname:",
+        "- A career stats panel: points, per-game averages and games played (ABA seasons included where they apply)",
+        "- Born, died, height, draft, every team and the major honours",
+        "- A one-line verdict and a short, vivid account of the career",
+        "Every date, trade, title and total has been checked against league and Hall of Fame records as of December 2026. Statistics for active players run through the end of the 2025-26 season, including the latest moves, retirements and records.",
+        "Also inside: The Hundred by the Numbers (career leaders among the 100) and a Players by Nation index.",
+        "No ranking. No countdown. Open it anywhere and pick a fight.",
+        "An independent publication. Not affiliated with, sponsored or endorsed by the National Basketball Association, any team or any player."
+      ],
+      "learn": [
+        "A career stats panel for each player: points, per-game averages and games played",
+        "Born, died, height, draft, every team and the major honours",
+        "A one-line verdict and a short account of each career",
+        "The Hundred by the Numbers and a Players by Nation index"
+      ],
+      "audience": [
+        "Basketball fans",
+        "Readers who enjoy sports history and statistics"
+      ],
+      "details": {
+        "Format": "Hardcover",
+        "Pages": "112",
+        "Language": "English",
+        "Publisher": "MAIIO SPORTING CO"
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0HWYRR32R"
+    },
+    {
+      "title": "100 Football Legends",
+      "subtitle": "The greatest players of all time",
+      "category": "Sports & Football",
+      "cover": "https://m.media-amazon.com/images/I/51tuNS8m1NL._SL1491_.jpg",
+      "color": "#101010",
+      "short": "100 of the finest footballers who ever played, from Pelé to Haaland, in alphabetical order with one page per player.",
+      "description": [
+        "Every argument about the greatest starts here.",
+        "From Pelé to Haaland, this book brings together 100 of the finest footballers who ever played, in alphabetical order. Each player gets one page: a fact panel with birth date, nationality, position, main clubs and major honours, followed by the story of a career, from the first breakthrough to the moments that made them legends.",
+        "Goalkeepers sit beside strikers, and defenders beside playmakers. Beckenbauer, Cruyff, Maradona, Zidane, Ronaldinho, Messi and Cristiano Ronaldo are all here, along with greats such as Yashin, Puskás, Di Stéfano, Garrincha and Eusébio, and modern stars Mbappé, Haaland and Vinícius Júnior.",
+        "Inside you'll find:",
+        "• 100 player profiles, one page each",
+        "• Quick-reference fact panels for every player",
+        "• Stories written to be read, not skimmed",
+        "• A Players by Nation index",
+        "• Facts accurate as of 2026",
+        "There is no ranking and no countdown. Start anywhere, read as much as you like, and decide for yourself who comes out on top.",
+        "A handsome hardcover for football fans of every age, and a perfect gift for birthdays, holidays and match days."
+      ],
+      "learn": [
+        "100 player profiles, one page each",
+        "Quick-reference fact panels for every player",
+        "Stories written to be read, not skimmed",
+        "A Players by Nation index",
+        "Facts accurate as of 2026"
+      ],
+      "audience": [
+        "Football fans of every age",
+        "Anyone looking for a gift for birthdays, holidays and match days"
+      ],
+      "details": {
+        "Format": "Hardcover",
+        "Pages": "112",
+        "Language": "English",
+        "Publisher": "MAIIO SPORTING CO"
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0HVT6WTDD"
+    },
+    {
+      "title": "How to Bully a Bully",
+      "subtitle": "Words Only. No Mercy. A Strictly Non-Violent Field Manual of Savage Comebacks and Psychological Warfare",
+      "category": "Other Publications",
+      "cover": "images/covers/31072.jpg",
+      "color": "#F8F8F8",
+      "short": "A strictly non-violent field manual of savage comebacks: words only, no punches, no threats.",
+      "description": [
+        "Somebody has been making your life smaller, for free. Time to send an invoice.",
+        "Every bully runs the same small business. They say the thing, wait for the flinch and collect the laugh. This book closes the shop, takes the stock and hands them a receipt.",
+        "No punches. No threats. Nothing you'd have to explain to a teacher, a manager or a judge. Just words: ninety of them, ranked by sting, sorted by species and delivered in the voice of someone who has never once been bothered.",
+        "Inside:",
+        "• A field guide to twelve bullies, from the Group Chat Assassin to the Boss Who Yells, each with a weak point",
+        "• The Roast Arsenal: ninety one-liners for the credit-stealer, the copycat, the gym alpha, the sibling and the comment-section warrior",
+        "• The Doctrine of Unbothered, plus the Pause, the Stare and the word \"Okay\"",
+        "• Seven battle plans with codenames, four phases and no mercy",
+        "• Mock-official forms, a final exam and a certificate for your wall",
+        "\"Cruel and unfunny. That's brave. Most people pick one.\"",
+        "\"I don't hate you. You're just a hobby I'm about to quit.\"",
+        "The cruelest thing you can do to a bully is be fine. This book covers the second cruelest.",
+        "A gift for the friend who always thinks of the perfect comeback three hours too late, the coworker stuck next to the loudest person in the office, or anyone who has sat through one \"just joking\" too many.",
+        "Words only. No mercy. Strictly legal."
+      ],
+      "learn": [
+        "A field guide to twelve bullies, each with a weak point",
+        "The Roast Arsenal: ninety one-liners",
+        "The Doctrine of Unbothered, plus the Pause, the Stare and the word \"Okay\"",
+        "Seven battle plans with codenames and four phases",
+        "Mock-official forms, a final exam and a certificate"
+      ],
+      "audience": [
+        "The friend who always thinks of the perfect comeback three hours too late",
+        "Anyone stuck next to the loudest person in the office"
+      ],
+      "details": {
+        "Format": "Paperback",
+        "Pages": "144",
+        "Language": "English",
+        "Publisher": "MAIIO SPORTING CO"
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0HVZWRK41"
+    },
+    {
+      "title": "How to Get Your Money Back in 60 Days",
+      "subtitle": "A Very Unprofessional Guide to Collecting Your Own Money",
+      "category": "Other Publications",
+      "cover": "images/covers/31073.jpg",
+      "color": "#F0E8E0",
+      "short": "Sixty days of reminders, starting polite and ending openly desperate, for the person who borrowed your money.",
+      "description": [
+        "Someone borrowed your money. Since then they've become a very busy person with a very quiet phone.",
+        "This book does the reminding for you. Write their name inside and hand it over. Sixty days of reminders do the rest. They start polite, then turn suspicious, then sarcastic, and end up openly desperate.",
+        "Inside:",
+        "• 60 daily reminders, one per page, each one a little less patient than the last",
+        "• Fake invoices, overdue notices and official-looking stamps",
+        "• A \"To / From / Amount Owed\" page so they know exactly who sent it and why",
+        "• A tear-out certificate for the day they finally pay",
+        "Day 37: \"If you are holding my money hostage, I would like proof that it's unharmed. A recent photograph. A serial number. Anything.\"",
+        "It works as a birthday gift, a Secret Santa, or a very pointed housewarming present. It's cheaper than a lawyer and more effective than a text they've already left on read."
+      ],
+      "learn": [
+        "60 daily reminders, one per page, each one a little less patient than the last",
+        "Fake invoices, overdue notices and official-looking stamps",
+        "A \"To / From / Amount Owed\" page",
+        "A tear-out certificate for the day they finally pay"
+      ],
+      "audience": [
+        "Anyone waiting on money a friend owes them",
+        "Gift buyers looking for a birthday, Secret Santa or pointed housewarming present"
+      ],
+      "details": {
+        "Format": "Paperback",
+        "Pages": "66",
+        "Language": "English",
+        "Publisher": "MAIIO SPORTING CO"
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0HVPXC8SL"
+    },
+    {
+      "title": "Physical Literacy",
+      "subtitle": "A Curriculum for ages 6 and Up",
+      "category": "Education & Learning",
+      "cover": "images/covers/31068.jpg",
+      "color": "#E0D8C8",
+      "short": "A complete, ready-to-teach movement program for schools, sports coaches, NGOs and youth programs.",
+      "description": [
+        "Give every child the skills, confidence and love of movement that last a lifetime.",
+        "Physical Literacy: A Curriculum for Ages 6 and Up is a complete, ready-to-teach movement program for schools, sports coaches, NGOs and youth programs. It turns physical activity into a structured course, with clear progressions, so every learner grows at their own pace and nobody gets left on the sideline.",
+        "The curriculum is built around four elements of physical literacy: competence, confidence, knowledge and engagement. It covers ten units, from fundamental movement skills and object control to body awareness, games, fitness and lifelong activity, with lessons written for three age groups: 6–9, 10–13 and 14 and up.",
+        "What's inside:",
+        "- 90 complete lessons, each 30 to 45 minutes",
+        "- A clear goal, equipment list and space setup for every lesson",
+        "- A warm-up, main activity and cool-down, timed and easy to follow",
+        "- Adaptations to make each activity easier, harder or more inclusive",
+        "- Reflection questions and a quick check to see learning in action",
+        "- Progress checklists for every age group",
+        "- An equipment list, reflection and observation templates, and a glossary of key terms",
+        "- Practical safety and inclusion guidance",
+        "No special facility is needed. The lessons use simple equipment like cones, balls, hoops and jump ropes, and they work in a gym, a hall, a playground or an open field. Whether you lead one class a week or a whole season, each lesson is ready to pick up and teach.",
+        "Perfect for PE teachers, sports coaches, after-school and community leaders, homeschool families and NGO program staff."
+      ],
+      "learn": [
+        "90 complete lessons, each 30 to 45 minutes",
+        "A clear goal, equipment list and space setup for every lesson",
+        "A warm-up, main activity and cool-down, timed and easy to follow",
+        "Adaptations to make each activity easier, harder or more inclusive",
+        "Progress checklists for every age group",
+        "Practical safety and inclusion guidance"
+      ],
+      "audience": [
+        "PE teachers",
+        "Sports coaches",
+        "After-school and community leaders",
+        "Homeschool families",
+        "NGO program staff"
+      ],
+      "details": {
+        "Format": "Paperback",
+        "Pages": "223",
+        "Language": "English",
+        "Publisher": "MAIIO SPORTING CO"
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0HVKGLF7T"
+    },
+    {
+      "title": "Uncommon Sense, Encoded",
+      "subtitle": "150 Large-Print Cryptograms of Wit & Wisdom from the Ancient World to the Jazz Age",
+      "category": "Other Publications",
+      "cover": "images/covers/31062.jpg",
+      "color": "#102038",
+      "short": "150 large-print cryptograms of genuine quotations from people who were funny, wise, or both, from the ancient world to the Jazz Age.",
+      "description": [
+        "Crack the code. Meet the wits.",
+        "Somewhere in these pages, Mark Twain is grumbling about the annoyance of a good example, Aesop is warning you about liars, and Oscar Wilde is admitting he can resist everything except temptation. All you have to do is crack the code.",
+        "Uncommon Sense, Encoded gathers 150 genuine quotations from people who were funny, wise, or both, from the ancient world to the Jazz Age. Every line was traced to the book, letter or speech it came from, so you won't find famous words that famous people never said.",
+        "Inside you'll find:",
+        "150 cryptograms, one per page, in big, bold, easy-to-read letters",
+        "Room to write under every single letter, plus a handy key strip on each page",
+        "Hints that taper off, with three free letters at the start and none by the end",
+        "A friendly how-to guide with a fully worked example and solving tips",
+        "A complete answer key with the true story behind every quote",
+        "Perfect for seniors, puzzle lovers, history buffs and anyone who enjoys a good brain workout. It also makes a thoughtful gift for parents, grandparents, retirees or friends.",
+        "Sharpen a pencil. Ancient philosophers, Victorian wits and one very sarcastic dictionary are waiting for you."
+      ],
+      "learn": [
+        "150 cryptograms, one per page, in big, bold, easy-to-read letters",
+        "Room to write under every letter, plus a key strip on each page",
+        "Hints that taper off, with three free letters at the start and none by the end",
+        "A how-to guide with a fully worked example and solving tips",
+        "A complete answer key with the true story behind every quote"
+      ],
+      "audience": [
+        "Seniors",
+        "Puzzle lovers",
+        "History buffs",
+        "Anyone who enjoys a brain workout"
+      ],
+      "details": {
+        "Format": "Paperback",
+        "Pages": "202",
+        "Language": "English",
+        "Publisher": "MAIIO SPORTING CO"
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0HNDS13QD"
+    },
+    {
+      "title": "Small-Sided Football Tactics",
+      "subtitle": "A visual guide to 5v5, 6v6, 7v7",
+      "category": "Sports & Football",
+      "cover": "images/covers/31065.jpg",
+      "color": "#182848",
+      "short": "A visual guide that turns the 5v5, 6v6 and 7v7 game into clear, colour-coded diagrams you can take straight to the training pitch.",
+      "description": [
+        "Play smarter in small spaces.",
+        "Small-sided football rewards players and teams who understand shape, timing and space. This visual guide turns the 5v5, 6v6 and 7v7 game into clear, colour-coded diagrams you can take straight to the training pitch.",
+        "Each page focuses on one idea and shows who moves, where the ball goes and why. Our team is in red and opponents in green, with simple pass, run and dribble arrows, so even young players can follow along.",
+        "Inside you'll find:",
+        "The basics: roles, team shape, using space and the core principles of small-sided play",
+        "5v5: the 2-2, 1-2-1 and 2-1-1 formations in attack, defence and transition",
+        "6v6: the 2-2-1, 1-2-2 and 2-1-2 formations, with build-up patterns and pressing",
+        "7v7: the 2-3-1, 3-2-1 and 2-2-2 formations, with counters, overloads and match situations",
+        "Final reference: quick-look summaries to use on match day",
+        "Perfect for:",
+        "Grassroots and youth coaches",
+        "Parents who coach",
+        "Futsal and five-a-side teams",
+        "Players who want to understand the game better"
+      ],
+      "learn": [
+        "The basics: roles, team shape, using space and the core principles of small-sided play",
+        "5v5: the 2-2, 1-2-1 and 2-1-1 formations in attack, defence and transition",
+        "6v6: the 2-2-1, 1-2-2 and 2-1-2 formations, with build-up patterns and pressing",
+        "7v7: the 2-3-1, 3-2-1 and 2-2-2 formations, with counters, overloads and match situations",
+        "Quick-look summaries to use on match day"
+      ],
+      "audience": [
+        "Grassroots and youth coaches",
+        "Parents who coach",
+        "Futsal and five-a-side teams",
+        "Players who want to understand the game better"
+      ],
+      "details": {
+        "Format": "Paperback",
+        "Pages": "78",
+        "Language": "English",
+        "Publisher": "MAIIO SPORTING CO"
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0HNDQ756V"
+    },
+    {
+      "title": "Kitchen Line Ledger",
+      "subtitle": "The Pickleball Match Log & Season Record Book",
+      "category": "Sports",
+      "cover": "images/covers/31067.jpg",
+      "color": "#102840",
+      "short": "The match log for pickleball players who want to know why they win, not just whether they won.",
+      "description": [
+        "Kitchen Line Ledger is the match log for pickleball players who want to know why they win, not just whether they won. Track each game point by point on a clear scoreboard grid, write down what worked, rate your key shots, and watch your patterns show up over a full season.",
+        "What's inside:",
+        "* 96 match sheets: date, court, singles, doubles or mixed, side-out or rally scoring, partner, opponents, and a point-by-point scoreboard for 3 games, with first-serve tracking, final scores, \"what worked\" and \"fix next time\"",
+        "* Skill rating tracker: a month-by-month chart plus a rating log",
+        "* Partner record: wins, losses and win % with each partner",
+        "* Opponent scouting cards: playing style, strengths, weaknesses, game plan and head-to-head record",
+        "* Drill cards for dinks, third-shot drops, resets and serves, with made/tried counts",
+        "* Monthly shot self-ratings for 12 key skills",
+        "* Tournament bracket and results log",
+        "* Quarterly season summaries and a two-page Season in Review",
+        "* Court-side quick rules written in plain language",
+        "* A presentation page, so it's ready to give as a gift",
+        "Its 6 x 9 size fits a paddle bag, and every page leaves real room to write. A great gift for league players, club regulars, tournament competitors, beginners building good habits, and coaches."
+      ],
+      "learn": [
+        "96 match sheets with a point-by-point scoreboard for 3 games",
+        "Skill rating tracker and partner record",
+        "Opponent scouting cards",
+        "Drill cards and monthly shot self-ratings",
+        "Tournament bracket, season summaries and a Season in Review"
+      ],
+      "audience": [
+        "League players",
+        "Club regulars",
+        "Tournament competitors",
+        "Beginners building good habits",
+        "Coaches"
+      ],
+      "details": {
+        "Format": "Paperback",
+        "Pages": "124",
+        "Language": "English",
+        "Publisher": "MAIIO SPORTING CO"
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0HNNCM26J"
+    },
+    {
+      "title": "Guest Register",
+      "subtitle": "Hotel, Guest House & Vacation Rental Check-In Log",
+      "category": "Other Publications",
+      "cover": "images/covers/31060.jpg",
+      "color": "#102040",
+      "short": "One clean place for homestay, guest house, Airbnb and hotel owners to record every stay.",
+      "description": [
+        "Stop losing guest details on loose paper.",
+        "This guest register gives homestay, guest house, Airbnb, and hotel owners one clean place to record every stay.",
+        "Inside you'll find:",
+        "Pages for guest name, phone, and ID details",
+        "Check-in and check-out date and time",
+        "Room number, number of guests.",
+        "Payment received .",
+        "Large 8.5 x 11 in pages with plenty of writing space",
+        "Good for homestays, B&Bs, hostels, lodges, resorts, vacation rentals, and farm stays. It also makes a practical gift for new hosts.",
+        "Scroll up and click Buy Now to start keeping your guest records in order.",
+        "\"A thoughtful gift for new Airbnb hosts, homestay owners, B&B owners, and anyone opening a guest house.\""
+      ],
+      "learn": [
+        "Pages for guest name, phone, and ID details",
+        "Check-in and check-out date and time",
+        "Room number and number of guests",
+        "Payment received",
+        "Large 8.5 x 11 in pages with plenty of writing space"
+      ],
+      "audience": [
+        "Homestays, B&Bs, hostels, lodges, resorts, vacation rentals and farm stays",
+        "New hosts"
+      ],
+      "details": {
+        "Format": "Paperback",
+        "Pages": "120",
+        "Language": "English",
+        "Publisher": "MAIIO SPORTING CO"
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0HP3PZ21H"
+    },
+    {
+      "title": "The Smoke-Free Year",
+      "subtitle": "A 365-Day Quit Smoking Tracker and Healing Journal",
+      "category": "Other Publications",
+      "cover": "images/covers/31061.jpg",
+      "color": "#F8F8E8",
+      "short": "A calm daily guide, tracker and healing journal that walks with you through a full year smoke-free.",
+      "description": [
+        "One year. One day at a time.",
+        "Quitting smoking is not one big decision. It is 365 small ones. The Smoke-Free Year is a calm daily guide, tracker and healing journal that walks with you through a full year smoke-free without lectures, scare tactics or fluff.",
+        "Each day gives you a short, clear note about what your body and mind are doing, then space to track what actually matters: money saved, cravings and one win. A simple lungs icon starts dark on Day 1 and lightens across the year, so progress is something you can see.",
+        "Inside you'll find:",
+        "365 daily pages with a brief healing note plus Money saved, Cravings today and One win today",
+        "Lungs that get lighter as you move from Day 1 toward Day 365",
+        "Reward pages at Days 7, 14, 30, 60, 90, 100, 180 and 270, plus a graduation certificate after Day 365",
+        "Facts you can trust, written in plain American English and grounded in well-known health sources",
+        "A gentle ending that helps you keep going after the year without spoiling the start if you flip ahead",
+        "Built for real life:",
+        "People quitting for the first time or starting over",
+        "Anyone who wants a daily habit, not a thick textbook",
+        "A thoughtful gift for someone ready to quit",
+        "Track your days. Watch your body heal. Start with Day 1.",
+        "6 × 9 in paperback · 386 pages · black and white interior · white paper",
+        "This journal supports your quit journey. It is not medical advice. If you need personal guidance, talk with a healthcare professional or a free quit line in your country."
+      ],
+      "learn": [
+        "365 daily pages with a brief healing note plus Money saved, Cravings today and One win today",
+        "Lungs that get lighter from Day 1 toward Day 365",
+        "Reward pages at milestone days, plus a graduation certificate after Day 365",
+        "Facts written in plain American English and grounded in well-known health sources"
+      ],
+      "audience": [
+        "People quitting for the first time or starting over",
+        "Anyone who wants a daily habit, not a thick textbook",
+        "Anyone looking for a gift for someone ready to quit"
+      ],
+      "details": {
+        "Format": "Paperback",
+        "Pages": "386",
+        "Language": "English",
+        "Publisher": "MAIIO SPORTING CO"
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0HP7PNB9W"
+    },
+    {
+      "title": "Lost in Generation",
+      "subtitle": "A Two-Way Translation Guide for Gen Z & Millennials",
+      "category": "Other Publications",
+      "cover": "images/covers/31071.jpg",
+      "color": "#F8D828",
+      "short": "A friendly, two-part phrasebook that helps Gen Z and Millennials finally understand each other.",
+      "description": [
+        "Same language. Different update.",
+        "Ever read a text that said \"it's giving main character\" and wondered what was being given? Or received a \"Can we chat?\" and assumed you were in trouble? Lost in Generation is a friendly, two-part phrasebook that helps Gen Z and Millennials finally understand each other, with no eye-rolling and no mocking either side.",
+        "Part 1: Gen Z, Decoded: A Field Guide for Millennials",
+        "Part 2: Millennials, Decoded: A Field Guide for Gen Z",
+        "Inside you'll find:",
+        "• 178 terms explained in plain English: 97 Gen Z terms and 81 Millennial terms, each with its meaning and an example sentence",
+        "• Emoji meanings from both sides, so you know why a skull or a slight smile can land very differently",
+        "• Abbreviation tables that unpack the shorthand in the group chat",
+        "• Paired real-life scenarios: the same moment told from both generations' points of view, with what each side actually means and what to try next",
+        "• Chapters on texting vs. phone calls, work habits, money, humor and values",
+        "• Two quizzes with answer keys to test how fluent you really are",
+        "• Conversation starters and a Notes page for the new words you pick up",
+        "Kind, curious and fun. This book laughs with both generations, never at them. It treats slang as a moving target and reminds you that every friend group is different.",
+        "A thoughtful pick for:",
+        "• White elephant exchanges and office parties",
+        "• Parents and teens who want a laugh together",
+        "• Coworkers on teams that span generations",
+        "• Siblings, cousins and family game nights",
+        "• Birthdays, stocking stuffers and \"just because\" surprises",
+        "Read one half, swap with someone from the other generation, then compare notes. You might be surprised how much you already agree on.",
+        "6 x 9 in paperback, 118 pages, black and white interior."
+      ],
+      "learn": [
+        "178 terms explained in plain English: 97 Gen Z terms and 81 Millennial terms",
+        "Emoji meanings from both sides",
+        "Abbreviation tables that unpack group-chat shorthand",
+        "Paired real-life scenarios from both generations' points of view",
+        "Two quizzes with answer keys",
+        "Conversation starters"
+      ],
+      "audience": [
+        "Parents and teens",
+        "Coworkers on teams that span generations",
+        "Siblings, cousins and family game nights",
+        "White elephant exchanges and office parties"
+      ],
+      "details": {
+        "Format": "Paperback",
+        "Pages": "118",
+        "Language": "English",
+        "Publisher": "MAIIO SPORTING CO"
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0HP82P51Z"
+    },
+    {
+      "title": "The Faithful",
+      "subtitle": "The True Stories of Fifty Extraordinary Dogs",
+      "category": "Other Publications",
+      "cover": "images/covers/31069.jpg",
+      "color": "#E8E0D0",
+      "short": "Fifty remarkable true stories and enduring legends of extraordinary dogs, of loyalty, bravery and devotion.",
+      "description": [
+        "Some dogs don't just live beside us—they rewrite what loyalty means.",
+        "The Faithful gathers fifty remarkable true stories and enduring legends of extraordinary dogs: protectors who stood between danger and the people they loved, companions who refused to leave a side, working partners who earned their keep with courage, and everyday heroes whose quiet devotion outlasted every hardship.",
+        "From historic accounts to modern rescues and remarkable real-life bonds, these short, vivid narratives celebrate the grit, heart, and steadfastness that make dogs unique among animals—and unforgettable among friends.",
+        "Inside you'll find:",
+        "• Fifty remarkable true stories and enduring legends of loyalty, bravery, and devotion",
+        "• Short chapters you can read in one sitting or savor over weeks",
+        "• A warm, inspiring collection for readers 12 and up",
+        "Whether you share your home with a dog, remember one who shaped your life, or simply believe that courage often wears a wagging tail, The Faithful is a tribute to the animals who never give up on us."
+      ],
+      "learn": [
+        "Fifty remarkable true stories and enduring legends of loyalty, bravery, and devotion",
+        "Short chapters you can read in one sitting or savor over weeks"
+      ],
+      "audience": [
+        "Readers 12 and up",
+        "Anyone who shares a home with a dog or remembers one",
+        "Dog lovers"
+      ],
+      "details": {
+        "Format": "Hardcover",
+        "Pages": "142",
+        "Language": "English",
+        "Publisher": "MAIIO SPORTING CO"
+      },
+      "amazonUrl": "https://www.amazon.com/dp/B0HPT7419J"
+    },
+    {
+      "title": "Understanding Football Formations",
+      "subtitle": "A Plain-English Guide to Modern Shapes, Player Roles and Coaching Tactics for Fans, Young Players and Coaches",
+      "category": "Sports & Football",
+      "cover": "",
+      "color": "#F0F0E8",
+      "short": "A plain-English guide to 20 football formations, explained through 100 tactical pitch diagrams for fans, young players and coaches.",
+      "description": [
+        "EVERY SHAPE HAS A LOGIC. LEARN TO READ IT.",
+        "Why does one team line up in a 4-2-3-1 and another in a 3-5-2? What does each shape give a side, and where does it leave space for the opponent? This book answers those questions in plain English.",
+        "It examines 20 formations, from the modern 4-2-3-1, 3-4-2-1, 4-3-3 and 3-5-2 to the historic 2-3-5 Pyramid and the WM. Each is explained through 100 tactical pitch diagrams, with player-by-player roles, advantages and disadvantages, how to play each shape and how to counter it.",
+        "League data from the 2026-27 Premier League, La Liga, Serie A and Bundesliga shows which formations are actually being used. Training drills, coach's checklists, a match-up guide, blank pitch templates and a tactics glossary turn the ideas into work on the pitch.",
+        "Inside this book:",
+        "20 formations, from the modern 4-2-3-1 and 3-4-2-1 to the historic 2-3-5 and WM",
+        "100 tactical pitch diagrams showing roles, movement and passing options",
+        "2026-27 formation usage across the Premier League, La Liga, Serie A and Bundesliga",
+        "Advantages, disadvantages, how to play and how to counter each shape",
+        "Training drills, coach's checklists, a match-up guide, blank pitch templates and a glossary",
+        "Built for fans, young players and coaches."
+      ],
+      "learn": [
+        "20 formations, from the modern 4-2-3-1 and 3-4-2-1 to the historic 2-3-5 and WM",
+        "100 tactical pitch diagrams showing roles, movement and passing options",
+        "2026-27 formation usage across the Premier League, La Liga, Serie A and Bundesliga",
+        "Advantages, disadvantages, how to play and how to counter each shape",
+        "Training drills, coach's checklists, a match-up guide, blank pitch templates and a glossary"
+      ],
+      "audience": [
+        "Fans",
+        "Young players",
+        "Coaches"
+      ],
+      "details": {
+        "Pages": "192",
+        "Language": "English",
+        "Publisher": "MAIIO SPORTING CO"
+      },
+      "amazonUrl": ""
     }
   ]
 }
