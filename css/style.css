@@ -152,6 +152,12 @@ form button{margin-top:1.6rem}
 .wall-cat h3{font-size:1.7rem;margin-bottom:1.6rem;padding-bottom:.8rem;border-bottom:1px solid var(--rule)}
 .wall-cat h3 a{text-decoration:none}
 .wall-cat h3 a:hover{text-decoration:underline}
+/* compact covers */
+.wall{grid-template-columns:repeat(auto-fill,128px);gap:1.8rem 1.4rem;justify-content:start}
+.wall-cat{margin-bottom:3rem}
+.wall-cat h3{font-size:1.4rem;margin-bottom:1.2rem}
+.wall-item .t{font-size:.78rem}
+@media(max-width:560px){.wall{grid-template-columns:repeat(auto-fill,96px);gap:1.4rem 1rem}}
 
 
 
