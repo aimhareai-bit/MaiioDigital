@@ -1,3 +1,5 @@
+books.json
+100%
 {
   "books": [
     {
@@ -85,7 +87,7 @@
       "title": "The Parts of You I Never Knew: Mom",
       "subtitle": "A keepsake journal of your life, your dreams, and your wishes for us",
       "category": "Other Publications",
-      "cover": "",
+      "cover": "https://m.media-amazon.com/images/I/61HGktmT4jL._SL1422_.jpg",
       "color": "#381838",
       "short": "A keepsake journal that asks your mom about the life she had before anyone called her Mom, to be answered in her own time and kept in her own handwriting.",
       "description": [
@@ -118,12 +120,12 @@
         "Mothers who want to leave their story for their children"
       ],
       "details": {
-        "Format": "Paperback",
+        "Format": "Hardcover",
         "Pages": "132",
         "Language": "English",
         "Publisher": "MAIIO SPORTING CO"
       },
-      "amazonUrl": ""
+      "amazonUrl": "https://www.amazon.com/dp/B0HXZ3WSV7"
     },
     {
       "title": "Top Flight: Season by Season",
@@ -704,7 +706,7 @@
       "title": "Understanding Football Formations",
       "subtitle": "A Plain-English Guide to Modern Shapes, Player Roles and Coaching Tactics for Fans, Young Players and Coaches",
       "category": "Sports & Football",
-      "cover": "",
+      "cover": "https://m.media-amazon.com/images/I/51aWOZpvNEL._SL1250_.jpg",
       "color": "#F0F0E8",
       "short": "A plain-English guide to 20 football formations, explained through 100 tactical pitch diagrams for fans, young players and coaches.",
       "description": [
@@ -733,11 +735,12 @@
         "Coaches"
       ],
       "details": {
+        "Format": "Paperback",
         "Pages": "192",
         "Language": "English",
         "Publisher": "MAIIO SPORTING CO"
       },
-      "amazonUrl": ""
+      "amazonUrl": "https://www.amazon.com/dp/B0HXZSWKS9"
     }
   ]
 }
